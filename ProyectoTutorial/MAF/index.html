@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Florería premium. Encuentra los mejores arreglos florales y ramos.">
+    <title>Malu Arreglos Florales | Flores Frescas y Arreglos</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo" onclick="showHome()">
+            <span class="logo-icon">✿</span>
+            <h1>Malu Arreglos Florales</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showHome()">Inicio</a></li>
+                <li><a href="#">Catálogo</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="app-container">
+        <!-- Vista de Productos (Home) -->
+        <section id="home-view" class="view active">
+            <div class="hero">
+                <h2>Diseños florales para cada ocasión</h2>
+                <p>Descubre nuestra colección de ramos elaborados por expertos floristas.</p>
+            </div>
+
+            <div class="products-grid" id="products-grid">
+                <!-- Se poblará con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Vista de Detalles del Producto -->
+        <section id="detail-view" class="view hidden">
+            <button class="back-btn" onclick="showHome()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+                Volver al catálogo
+            </button>
+            <div class="product-detail-container" id="product-detail-container">
+                <!-- Se poblará con JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Supabase SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <!-- Archivo de Credenciales Seguro -->
+    <script src="./config.js"></script>
+    <!-- Tu Lógica local -->
+    <script src="./app.js"></script>
+</body>
+
+</html>
